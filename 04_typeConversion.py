@@ -25,3 +25,6 @@ p=19
 print(bool(p))
 u=0
 print(bool(u))
+
+
+
