@@ -21,3 +21,5 @@ print(c) #heterogeneous in nature
 """traversing"""
 for i in c:
   print(i)
+
+
